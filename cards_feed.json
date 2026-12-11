@@ -1,7 +1,335 @@
 {
-  "updated_at": "2026-12-10 01:14 UTC",
+  "updated_at": "2026-12-11 04:02 UTC",
   "total_cards": 300,
   "cards": [
+    {
+      "id": "news_3955328",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Yahoo Finance",
+      "heroMetric": "Warren Buffett's Favor...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-11",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Yahoo Finance",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-11",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+      "instAvatar": "📡",
+      "instName": "Yahoo Finance",
+      "sourceName": "Yahoo Finance (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTV6SnRCb2NvaTZVR0lwZjIxZ1FNY3Z0aGpOSlIyejRiNkNtVUphd2RnM1k0bkNCb01MS3FwNTRwaFp0U2o3LUNEekVZclY4c29fd2ViNF9GY2xhRVE3MFJVTk9SREMxSEdyazRMUU5iTjA3RXFwUXA3X2ZMcDNOMUhHSXQzNi1MV1oxamxXNDc3UlRDelZ6Wm00emUzbzBZQ1E?oc=5",
+      "filingDate": "2026-12-11",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Warren Buffett's Favorite Tech Stock Was Apple. Here's What Berkshire's $76 Billion Stake Says Heading Into 2027.",
+        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Fri, 11 Dec 2026 00:20:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_5719270",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "NAI500",
+      "heroMetric": "Bill Ackman’s Fund Add...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-10",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "NAI500",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-10",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Bill Ackman’s Fund Adds to Netflix Stake, Can the Streaming Giant Regain Investor Favor",
+      "instAvatar": "📡",
+      "instName": "NAI500",
+      "sourceName": "NAI500 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHpqNEwyalhVcW1jTTNaUWlvRy1kbjlKTE9JRC1yLXFKdHBOYUMwal9mMnB5WGgxVzhvZHJfdy11OWRDSEs4YW9UU2hqZTMyMlRZdV9ha1kzQWRmbGlpdUNGYmhYVFpad0hmamd1cHEwNDVmOEY4RWVueEtibDlJd1N1VWE3Wk1BYUFpX0xObnlYTERQTFlGRU1jMG9aS2lxVEVRT2RlZ0tMTDVYU0J2dFNrWkxLNTFSY2c?oc=5",
+      "filingDate": "2026-12-10",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Bill Ackman’s Fund Adds to Netflix Stake, Can the Streaming Giant Regain Investor Favor",
+        "【信息来源与时间】首发媒体：NAI500 | 原始时间戳：Thu, 10 Dec 2026 07:47:37 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_2929836",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "CoStar",
+      "heroMetric": "News | Berkshire Resid...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-10",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "CoStar",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-10",
+          "val": "当日最新"
+        }
+      ],
+      "title": "News | Berkshire Residential raises $1.12 billion for its largest apartment investment fund",
+      "instAvatar": "📡",
+      "instName": "CoStar",
+      "sourceName": "CoStar (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFRON2pzSFdJckhtRHV3SzVYbGhsOXBTTHlVQnU5TjRITmlHQ2NyTUtDcFFCX3NkSFdQOElxRmh5RVRaS3haYjdnZDJveUlNbFdDWVJlR1RFLTR2dGRfd0JRdGpzTzNsNjNmY1EycmFJNFJyU29aMDVfZnNQSVAtVDA4ZmJjak5KTnZmTW9UenRuRnVLSUd5bVkwT2M4Q2piTW5SbFdqZndVeVkxYWVHcTF4VQ?oc=5",
+      "filingDate": "2026-12-10",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】News | Berkshire Residential raises $1.12 billion for its largest apartment investment fund",
+        "【信息来源与时间】首发媒体：CoStar | 原始时间戳：Thu, 10 Dec 2026 20:01:30 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_3946526",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Nasdaq",
+      "heroMetric": "31.4% of Berkshire's P...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-09",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Nasdaq",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-09",
+          "val": "当日最新"
+        }
+      ],
+      "title": "31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today.",
+      "instAvatar": "📡",
+      "instName": "Nasdaq",
+      "sourceName": "Nasdaq (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRG5fekR2TE1KbFNhdjZQeW9vc1hBYkpIaTE1eWpWYVN6dEdyN0h5WFRPVV8yamVhU2hzR0hySFpCQWVZVUtUVG5qNm9zMjVrYWhRc2R3QVk4TFZ5ekxuaUdFeHpyendKLUlMd1ZMLURiMjdUenVqczNaVU5LanMxQmpqeDRpMXFCNGd4N2V5NWNibUFuSE85ckJEQ2c2ZE0?oc=5",
+      "filingDate": "2026-12-09",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today.",
+        "【信息来源与时间】首发媒体：Nasdaq | 原始时间戳：Wed, 09 Dec 2026 09:35:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_6186535",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "TIKR.com",
+      "heroMetric": "Stanley Druckenmiller,...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-07",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "TIKR.com",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-07",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Stanley Druckenmiller, Cathie Wood and Another Famous Investor Own Palantir. Here’s Who Bought Recently",
+      "instAvatar": "📡",
+      "instName": "TIKR.com",
+      "sourceName": "TIKR.com (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXFHOUJPVnc3YS15OFpSaDlCSEVVSENBTFlfcEZqdkcxRUtUSFdLWXV5UVpPMXZzMWdUeUxtY1VySU1ZT29GUTJvNVFUVU51T3Q2TXphTkFRaVI4VGIxSHMzZ1Qya0tlc1p1ZVNMT29BcW02QnFJeDgxMGUzSHZ4MDduWHhQbldaRU9mQTdTcE1JU2R1?oc=5",
+      "filingDate": "2026-12-07",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Stanley Druckenmiller, Cathie Wood and Another Famous Investor Own Palantir. Here’s Who Bought Recently",
+        "【信息来源与时间】首发媒体：TIKR.com | 原始时间戳：Mon, 07 Dec 2026 15:38:11 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_4641504",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "BlackRock",
+      "heroMetric": "Weekly market commenta...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-06",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "BlackRock",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-06",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Weekly market commentary",
+      "instAvatar": "📡",
+      "instName": "BlackRock",
+      "sourceName": "BlackRock (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
+      "filingDate": "2026-12-06",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Weekly market commentary",
+        "【信息来源与时间】首发媒体：BlackRock | 原始时间戳：Sun, 06 Dec 2026 08:00:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_3406237",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Yahoo Finance",
+      "heroMetric": "Billionaire Stanley Dr...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-29",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Yahoo Finance",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-11-29",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+      "instAvatar": "📡",
+      "instName": "Yahoo Finance",
+      "sourceName": "Yahoo Finance (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzZWTzRpT2hqY0V0dzRQaUxuMG9mTEs2dl84cFc5dzhpOHBfWUtGTkE2Wi1uaU55bFc1QUdhVUdnbjd1OTk2QjZoTXhFS29MaUlkdXI3bm91d2x3Wk56UVVVUFcyQ3hDNENaZTAxRGo3Ql9wbGREbUl3VHZqZnNaY0pIdmZsUTc2aXdsY2JYcVUxQ2c1a08xd0c3QWJleGlLYlpvNUlaUC1pWUJGVFRGaHZXdw?oc=5",
+      "filingDate": "2026-11-29",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
+        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Sun, 29 Nov 2026 08:00:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_3697616",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Reuters",
+      "heroMetric": "Soros Fund ramps up In...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-13",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Reuters",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-11-13",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Soros Fund ramps up Intel stake to over $340 million in third quarter",
+      "instAvatar": "📡",
+      "instName": "Reuters",
+      "sourceName": "Reuters (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNU5NTnNGZkFTY1B0YjV1NVVUTzg1djhxeDdWODRhRFFGSUdpWnpIMG1rdlI2RnRoUzBVYVlqY0FwbHB0eDR1eVpTdlBfd1JaNVdRZVZBNTVQcjVMeXFFZDhUTE9FSml6TDlLVE4tZUZWWUVmSGRIRlM3NE9mVFNpOXFVZko1LTc0bHBjVG9PbkxmSWxWX2V5VzBtNG03UWIwUWdQV0lpNEw2TW5mYjlxYnZHLWVKVWxKYWc?oc=5",
+      "filingDate": "2026-11-13",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Soros Fund ramps up Intel stake to over $340 million in third quarter",
+        "【信息来源与时间】首发媒体：Reuters | 原始时间戳：Fri, 13 Nov 2026 08:00:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
     {
       "id": "news_2870851",
       "category": "macro",
@@ -11971,334 +12299,6 @@
       "detailLogic": [
         "【实时异动快讯】Bill Ackman’s Top 10 Stocks After Selling Stakes to Open a Brand-New Position",
         "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Sat, 21 Nov 2026 01:32:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_6151755",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "TIKR.com",
-      "heroMetric": "George Soros and 10 Ot...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-24",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "TIKR.com",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-24",
-          "val": "当日最新"
-        }
-      ],
-      "title": "George Soros and 10 Other Big Funds Sold Vistra Last Quarter, While 7 Bought. Who’s Right?",
-      "instAvatar": "📡",
-      "instName": "TIKR.com",
-      "sourceName": "TIKR.com (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSEE2Wkt0bkVIbHF0cURKc1F1blJpbkV4ZnhSNGZ0eV9TY1lEMnBLUWNGcm9SRGcybTd5UldOLTVfdUNZV04yZWdLdlhLTWU5ZzZUdlREU3dHWkhRLXB2SHgxMUdlUmtIUlRHanlreWVrOS1CUi1BVklQa0wwSU85N0EwZkJRVzE0UzQyNS1RUDZjb0RWYkt4RlFQWU1iMk1WX3FtcURudW1jMl9jUU1ILVZyQ19VVkkxUVZFSV9RUThFc2FnSTR6LTBjOWVfUHdGY2V2dGl0ak1RR3RkeDdDN3h3eVVsZ2JI?oc=5",
-      "filingDate": "2026-11-24",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】George Soros and 10 Other Big Funds Sold Vistra Last Quarter, While 7 Bought. Who’s Right?",
-        "【信息来源与时间】首发媒体：TIKR.com | 原始时间戳：Tue, 24 Nov 2026 19:11:42 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_5136824",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Yahoo Finance",
-      "heroMetric": "Berkshire Hathaway Has...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-24",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Yahoo Finance",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-24",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Berkshire Hathaway Has Sold More Than Half Its Bank of America Shares Since 2024. Is the Stock a Buy, Sell, or Hold 25% Below Its High?",
-      "instAvatar": "📡",
-      "instName": "Yahoo Finance",
-      "sourceName": "Yahoo Finance (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0tuNUpjeVM5VXlnanhTZVJmc3E5VTV2VmEyNWNWWnVzbWt3UE9wck9nV1dNdzluelFlY1BlUTBUNTZGcFF3ZlZkVkIyVGJhNHlnXzBQY3FhY0F3UzNaUlJWUDB2bnNTQ1N5X1VqVGJHZDVIOThfZkFKUVhBaUxDVkE3cDBHdEw0T0FNS0wxRjNJTnN5dHl4VlF2OWNzY0E?oc=5",
-      "filingDate": "2026-11-24",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Berkshire Hathaway Has Sold More Than Half Its Bank of America Shares Since 2024. Is the Stock a Buy, Sell, or Hold 25% Below Its High?",
-        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Tue, 24 Nov 2026 16:50:02 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_5258579",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "24/7 Wall St.",
-      "heroMetric": "The Gates Foundation T...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-24",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "24/7 Wall St.",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-24",
-          "val": "当日最新"
-        }
-      ],
-      "title": "The Gates Foundation Trust Sold 2.2 Million Berkshire Shares and Opened a $155 Million Dollar Tree Stake",
-      "instAvatar": "📡",
-      "instName": "24/7 Wall St.",
-      "sourceName": "24/7 Wall St. (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVzEwSTQ1X1RDcWxieG1jMl8yWGU0RnVxUjZPMEoyQVhoNkE1NWxCR0JtVlRhbzVxb3NBYVpLeXltelBSa2V5M1BFTUY2SV9KYzZIVERWR3J4VnZNUTFCYzMzWUVFekF6bmxNWVpBQjFIRzVreDJWb0Jrc1VEazYwNjNVaDV4Q2FGUVBHTVZNNVRiRjJKbmxtMUhmQlJVdGdSaEc5YkN3TnNlcy1OTE5laTFjWFZ5RjBLcjFIZU9nSVNqNS1Wc24taE1MNHJ4NC1DZDZvc2lqNXMzcUtkTWlsag?oc=5",
-      "filingDate": "2026-11-24",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】The Gates Foundation Trust Sold 2.2 Million Berkshire Shares and Opened a $155 Million Dollar Tree Stake",
-        "【信息来源与时间】首发媒体：24/7 Wall St. | 原始时间戳：Tue, 24 Nov 2026 16:53:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_6906954",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "证券之星",
-      "heroMetric": "股东增持来了！又一家银行股价24日再创新高_...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-24",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "证券之星",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-24",
-          "val": "当日最新"
-        }
-      ],
-      "title": "股东增持来了！又一家银行股价24日再创新高_银行新闻",
-      "instAvatar": "📡",
-      "instName": "证券之星",
-      "sourceName": "证券之星 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HWFhSQThNZTkxU2gxMTYxZTM3bkFHWXBCQWFVa1NuaEdlZkVsbWx4bWRaZ1BTeWd2U2JUWmEtRlVpd3JLVUNNWGpBZWliZmVFTVNSLUZBeVprVjFGTll6Qg?oc=5",
-      "filingDate": "2026-11-24",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】股东增持来了！又一家银行股价24日再创新高_银行新闻",
-        "【信息来源与时间】首发媒体：证券之星 | 原始时间戳：Tue, 24 Nov 2026 13:04:46 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_8052051",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "21财经",
-      "heroMetric": "南京银行大股东再增持，194亿净利背后的三道...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-24",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "21财经",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-24",
-          "val": "当日最新"
-        }
-      ],
-      "title": "南京银行大股东再增持，194亿净利背后的三道考题",
-      "instAvatar": "📡",
-      "instName": "21财经",
-      "sourceName": "21财经 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjNRMFRtNG13YjJtU0gwZE5rM2pVbG5tTmtUZUJqb2RKMlJTZnNsZmhVSTE5ekhYbjlwN3ZKYVFyN04zWG1TZXZnQmpnYmxDbERmU0J5U3l4M0RzaW51WThGb2RYN0FLZG1LckpsVThSclN3ZkFBLThEWnFFbktpR0NJNFRrMWlJSjVyM0lmTQ?oc=5",
-      "filingDate": "2026-11-24",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】南京银行大股东再增持，194亿净利背后的三道考题",
-        "【信息来源与时间】首发媒体：21财经 | 原始时间戳：Tue, 24 Nov 2026 07:01:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_1406485",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "东方财富",
-      "heroMetric": "赛诺菲从摩根大通和法国巴黎银行获得350亿美...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-24",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "东方财富",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-24",
-          "val": "当日最新"
-        }
-      ],
-      "title": "赛诺菲从摩根大通和法国巴黎银行获得350亿美元过桥贷款",
-      "instAvatar": "📡",
-      "instName": "东方财富",
-      "sourceName": "东方财富 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13dnhnbUJ6WG1sQkEzblBKU3JodExJdkJmRW9WM2pRQWtkeEFLQnBiTmZpM2NHRVktQkF2YjBUVUZfSGowM2FDT3JxNEgtcHhoZG81a0lZN2FCSG9zRC1mMDFibw?oc=5",
-      "filingDate": "2026-11-24",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】赛诺菲从摩根大通和法国巴黎银行获得350亿美元过桥贷款",
-        "【信息来源与时间】首发媒体：东方财富 | 原始时间戳：Tue, 24 Nov 2026 19:31:10 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_5800524",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Benzinga",
-      "heroMetric": "Stanley Druckenmiller ...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-23",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Benzinga",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-23",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Stanley Druckenmiller Sees 70% Chance of Data Centers in Space Within 10 Years — Duquesne Adds $30 Millio",
-      "instAvatar": "📡",
-      "instName": "Benzinga",
-      "sourceName": "Benzinga (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTFQ5eVVuOTY0NHZqUF9oUE9DMDF3NXFNZFpIaTNlR0tmYWVGMnRSZlNQaGhtMEhXdHlZV0xWcDk4OUhwWGtuVXExbGQ2Z1MtRnZ1WHJMZzA2a2N3YWlJRkZrbXhUVEhCWEppTkRveW9qcGRNdWZHeXliQmU1c1BudGtkUk1CVWhEcWRqOVVDQ3A0UXEtTHRnMi1xX0thbVR1dTdkNFpEdGQwN3VyZVlXNS1jcE1DdGlsLVdSaGhfRGlEamtJQ3pQa210b05VaExSTk5TY21UZnRGUGx5ay1GUEpGLVdERzIwZGNsN0U0cGs1TmtKWXZhU0FWR1d2eXdvQUE4QVRZWTl0NnNVcEE?oc=5",
-      "filingDate": "2026-11-23",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Stanley Druckenmiller Sees 70% Chance of Data Centers in Space Within 10 Years — Duquesne Adds $30 Millio",
-        "【信息来源与时间】首发媒体：Benzinga | 原始时间戳：Mon, 23 Nov 2026 08:29:43 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_9532147",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "24/7 Wall St.",
-      "heroMetric": "All Broadcom Has to Do...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-23",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "24/7 Wall St.",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-23",
-          "val": "当日最新"
-        }
-      ],
-      "title": "All Broadcom Has to Do is Deliver Modestly to Prove Stanley Druckenmiller Wrong and Hit $500 in 2027",
-      "instAvatar": "📡",
-      "instName": "24/7 Wall St.",
-      "sourceName": "24/7 Wall St. (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUVFoclRSSm9GNGhzM01FWU9HTUg5VkdTTlF1ZmUxZURFT054c3Y2bElrVnA3UHJVVm96c1hvckdHTUxGdVpiSF81N09IS2w3VEtFVFRkRVNmeFA3VVdURzFnYlJ4U01aODFwTU5xSk5jRzRlUnhzbTdISjd1ZnpzNjQyZ2lyRmx3UWRGSnU4b3NoT1dBV2ZSX050c2RiMkE2SWpXTW9zN1NKR0c5UGt4eWJhQ3hSaGJhMHV0eThXM0wycGxHME5oMGwxX3lhV2JKSVpIM2g2XzltMmM?oc=5",
-      "filingDate": "2026-11-23",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】All Broadcom Has to Do is Deliver Modestly to Prove Stanley Druckenmiller Wrong and Hit $500 in 2027",
-        "【信息来源与时间】首发媒体：24/7 Wall St. | 原始时间戳：Mon, 23 Nov 2026 17:45:00 GMT",
         "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
       ]
     }
