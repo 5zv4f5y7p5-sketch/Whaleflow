@@ -1,7 +1,335 @@
 {
-  "updated_at": "2026-12-22 17:48 UTC",
+  "updated_at": "2026-12-23 03:01 UTC",
   "total_cards": 300,
   "cards": [
+    {
+      "id": "news_3027336",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "中国基金报",
+      "heroMetric": "又出手了！平安人寿增持招商银行H股至22%",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-23",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "中国基金报",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-23",
+          "val": "当日最新"
+        }
+      ],
+      "title": "又出手了！平安人寿增持招商银行H股至22%",
+      "instAvatar": "📡",
+      "instName": "中国基金报",
+      "sourceName": "中国基金报 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fZjA5NDRYN1Npd2JrcWZ3UnlVcDZTeHJVUDh5d0poV2xKekg5WGZmSkZmSDNoaVdPWXpLOWwycUFLZ2FnQ1h2NF95N1FUaHZxUlVfaWdSNi1TZVV5TjB1NF9KdG5TQmJsTFNrZkpWU2hNRTYzT0JOTFR3?oc=5",
+      "filingDate": "2026-12-23",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】又出手了！平安人寿增持招商银行H股至22%",
+        "【信息来源与时间】首发媒体：中国基金报 | 原始时间戳：Wed, 23 Dec 2026 00:49:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_3605872",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "21财经",
+      "heroMetric": "主动ETF最新持仓：长江电力升至第5，广汇能...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-23",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "21财经",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-23",
+          "val": "当日最新"
+        }
+      ],
+      "title": "主动ETF最新持仓：长江电力升至第5，广汇能源获大幅增持",
+      "instAvatar": "📡",
+      "instName": "21财经",
+      "sourceName": "21财经 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTZxZmQ4cjhjZzZXWVJaMXpaMVFKd1o0ZTE1R0xqVDNfUEkxQW9QNldxVDkzdWxZVmFYcHhYU1V0SzAyTmFqdi1qdk81WG1SUXRscnVuS2M5ci1SZ2hSbG0yOUtfYllzT1ZlZ0RNOGdPTDFNeTZ5S3VIV2Jwd2JJOTc2UVBaNjUwcVBRcQ?oc=5",
+      "filingDate": "2026-12-23",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】主动ETF最新持仓：长江电力升至第5，广汇能源获大幅增持",
+        "【信息来源与时间】首发媒体：21财经 | 原始时间戳：Wed, 23 Dec 2026 01:22:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_196867",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "ch-aviation",
+      "heroMetric": "Berkshire Hathaway inc...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-22",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "ch-aviation",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-22",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Berkshire Hathaway increases Delta Air Lines stake to 10.6%",
+      "instAvatar": "📡",
+      "instName": "ch-aviation",
+      "sourceName": "ch-aviation (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWtnYmU0R1h4d3VsQ0todEFTc2RMWUVqeGd2UEVKZkYzMFlmaEo1bmtZY0dteFVlY2xpYXJGM2ZWaG1aRWtfT3pRTmFlZEo5elhXYnpfdmVzWDcwSGFSbVFKV3JhTmRfNmlOOTRvd1owYkxMa1FZOWMxUmRRWWlDMVpYNFpTZGMtWFhSdTFFZ3FqSlBub3A4VzVFMElCdw?oc=5",
+      "filingDate": "2026-12-22",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Berkshire Hathaway increases Delta Air Lines stake to 10.6%",
+        "【信息来源与时间】首发媒体：ch-aviation | 原始时间戳：Tue, 22 Dec 2026 20:50:50 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_9825219",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Trefis",
+      "heroMetric": "Buffett Gave Berkshire...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-22",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Trefis",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-22",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Buffett Gave Berkshire Shares, Not Cash. Should You?",
+      "instAvatar": "📡",
+      "instName": "Trefis",
+      "sourceName": "Trefis (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUU9QUDVoakhjZ3o4RkxVX0lkODQyQS1WMGU3QmF5UGYxMU9iUmRaMGwwRHR3NVNjcEJKcUtiTHlGRF8wV2dWaUZmVm5xdVFLbmZ4eVJwZW5tYXJBVG5KZDhfVF9Rb09HN1NlbENYZEhadXlsTlpOd0V1S2F1d2lfeF9HanQ5ZzJ0Q2V5MHdYZzdhUlFWSE5lOHk5Y3lXcnZYQUJJQmMyWUJJMkdBYTZxbQ?oc=5",
+      "filingDate": "2026-12-22",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Buffett Gave Berkshire Shares, Not Cash. Should You?",
+        "【信息来源与时间】首发媒体：Trefis | 原始时间戳：Tue, 22 Dec 2026 10:30:12 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_1994034",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "东方财富",
+      "heroMetric": "郭广昌接连减持重庆农商银行H股股份，年内累计...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-22",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "东方财富",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-22",
+          "val": "当日最新"
+        }
+      ],
+      "title": "郭广昌接连减持重庆农商银行H股股份，年内累计套现近14亿港元",
+      "instAvatar": "📡",
+      "instName": "东方财富",
+      "sourceName": "东方财富 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4LVc2NVBPRG45ZE9UdEtzSlJuU2tnMmFyRmFodFRjdlljek9oR0FFTVhsMk1vRTRBYllubmNkNFRIZWRmWXdUX1hudzRvMUJtc2h3REhuYlJXY0V2WHd6Zg?oc=5",
+      "filingDate": "2026-12-22",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】郭广昌接连减持重庆农商银行H股股份，年内累计套现近14亿港元",
+        "【信息来源与时间】首发媒体：东方财富 | 原始时间戳：Tue, 22 Dec 2026 11:25:04 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_762913",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "新京报",
+      "heroMetric": "资本大佬，为何减持这家万亿级银行？",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-22",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "新京报",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-22",
+          "val": "当日最新"
+        }
+      ],
+      "title": "资本大佬，为何减持这家万亿级银行？",
+      "instAvatar": "📡",
+      "instName": "新京报",
+      "sourceName": "新京报 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03N1Vhd1VzOTBOc3ctSGJFM05SYjBaT0gtN3djSFZfMHM4SmtvdVE2V1BSSGJkOWV3NzB0Y2Q4SjJTM09oZl82Nm5HU1RlUDlvXy1VMDYtZnJrcVlITUNVVDM0UUg?oc=5",
+      "filingDate": "2026-12-22",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】资本大佬，为何减持这家万亿级银行？",
+        "【信息来源与时间】首发媒体：新京报 | 原始时间戳：Tue, 22 Dec 2026 10:36:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_4246682",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "CNBC",
+      "heroMetric": "New Berkshire buys pus...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-20",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "CNBC",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-20",
+          "val": "当日最新"
+        }
+      ],
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "instAvatar": "📡",
+      "instName": "CNBC",
+      "sourceName": "CNBC (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdzZpV0RLNDV4N3VyUFNMTXB6OE1zLVl0eWlaX1Fvb0NxR1J2YTM4ZzRDNkdXVmFtTmpMT3pVazl0V18yYzZsTlctQTIzNlRuWWFSUG0tWEF5NlUxM1cyeXFuN0VVbWx2alhGd0htUGZGb1BiLW4ybkhhRkxzT3NfcV9Sci1TOGQ0Y1RDNUczZ2luMElfd2ZZ0gGcAUFVX3lxTE9pYXc2ZXlsWHZCV2taeHAyRVg2X2hOTkpfQ29XdEtndlhoN2dDR3RzcDJMOHZRZkVTTjlkUVJRS0VCSTNud1BnUUh0cFVGY1kyWmxGWlZPUzVvemxnLXlORUZyUlJVWTEwMVdZMGVNcXFrOVNCM2FvMkZxUEUwcGZnUXJ4UWptcWM3TGxmRzYyRXhCUFJ6d1lPQkRjeg?oc=5",
+      "filingDate": "2026-12-20",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】New Berkshire buys push its Delta stake above 10%",
+        "【信息来源与时间】首发媒体：CNBC | 原始时间戳：Sun, 20 Dec 2026 12:30:21 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_2864642",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "BlackRock",
+      "heroMetric": "Weekly market commenta...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-14",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "BlackRock",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-14",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Weekly market commentary",
+      "instAvatar": "📡",
+      "instName": "BlackRock",
+      "sourceName": "BlackRock (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+      "filingDate": "2026-12-14",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Weekly market commentary",
+        "【信息来源与时间】首发媒体：BlackRock | 原始时间戳：Mon, 14 Dec 2026 08:00:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
     {
       "id": "news_2036248",
       "category": "macro",
@@ -11971,334 +12299,6 @@
       "detailLogic": [
         "【实时异动快讯】Tracking George Soros’s 13F Portfolio – Q3 2026 Update",
         "【信息来源与时间】首发媒体：Seeking Alpha | 原始时间戳：Tue, 01 Dec 2026 00:36:54 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_2074634",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Yahoo Finance",
-      "heroMetric": "Billionaire Stanley Dr...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-29",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Yahoo Finance",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-29",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-      "instAvatar": "📡",
-      "instName": "Yahoo Finance",
-      "sourceName": "Yahoo Finance (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzZWTzRpT2hqY0V0dzRQaUxuMG9mTEs2dl84cFc5dzhpOHBfWUtGTkE2Wi1uaU55bFc1QUdhVUdnbjd1OTk2QjZoTXhFS29MaUlkdXI3bm91d2x3Wk56UVVVUFcyQ3hDNENaZTAxRGo3Ql9wbGREbUl3VHZqZnNaY0pIdmZsUTc2aXdsY2JYcVUxQ2c1a08xd0c3QWJleGlLYlpvNUlaUC1pWUJGVFRGaHZXdw?oc=5",
-      "filingDate": "2026-11-29",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Sun, 29 Nov 2026 09:32:02 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_2122023",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Yahoo Finance",
-      "heroMetric": "Billionaire Bill Ackma...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-04",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Yahoo Finance",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-04",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Billionaire Bill Ackman Has 38% of His New $5 Billion Portfolio Invested in Just 3 Stocks",
-      "instAvatar": "📡",
-      "instName": "Yahoo Finance",
-      "sourceName": "Yahoo Finance (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSzdyR0NLUGhSVGJXWVpYRlQ4NmVOdDc3elhlcXpOcmp1UTdUZU84b3NoRVFwSV9fX1lBeC1RakhPVmNwUzlnMXU1d0MxdTNsWjlnSWFkOHJta2hTWWp0eFk3RWJvbzU5QW8yeHBGRm1MX09vZEJlb3VZcGF3akNvRTVLVzVZcHBoLUpjTm1JbG9JVXgwVXNXeQ?oc=5",
-      "filingDate": "2026-12-04",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Billionaire Bill Ackman Has 38% of His New $5 Billion Portfolio Invested in Just 3 Stocks",
-        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Fri, 04 Dec 2026 13:20:02 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_4406117",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Nasdaq",
-      "heroMetric": "Prediction: This Is Wh...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-04",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Nasdaq",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-04",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Prediction: This Is What a $10,000 Investment in Berkshire Hathaway Will Be Worth in 20 Years",
-      "instAvatar": "📡",
-      "instName": "Nasdaq",
-      "sourceName": "Nasdaq (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTkdNdGEyZDk2UXRhZkZZWTBVMnJzUXhvSDFtbWt0dVZWd3lLb3I0Yy1lQ3l1VGJMMjhNTE1wTTNRVFlHZmpwVzZLVHFDcDQxZGNqemFjTldSNUlfOGJDRWh0OUw2WE01YXp3aEttTzJqMi1zTDhoaTlYWTNhbm5RN1NHd2hObjYwOHFRY2VtdFh0djAwZk44YzVyZlJzclRuazNSZDVnNG5Wdw?oc=5",
-      "filingDate": "2026-12-04",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Prediction: This Is What a $10,000 Investment in Berkshire Hathaway Will Be Worth in 20 Years",
-        "【信息来源与时间】首发媒体：Nasdaq | 原始时间戳：Fri, 04 Dec 2026 15:36:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_4813763",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Barron's",
-      "heroMetric": "Berkshire’s Stock Afte...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-04",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Barron's",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-04",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Berkshire’s Stock After Buffett",
-      "instAvatar": "📡",
-      "instName": "Barron's",
-      "sourceName": "Barron's (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZUxMcG9xU29aQ1BfRnc3T3hZdEZsT2h1R2VfdHNwdVZPQkNvUGhVc1A0MW5zZF9EM2VRQ2EyNHAwNW1objg1VURXdmRzNFoyU2tpM2ZuOUR4dEVnREQxdFEwOGxCRmE0MVg2bGRwQktBUmhPb2hZbjNJTGtmN3h4eWEwODJaQQ?oc=5",
-      "filingDate": "2026-12-04",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Berkshire’s Stock After Buffett",
-        "【信息来源与时间】首发媒体：Barron's | 原始时间戳：Fri, 04 Dec 2026 22:50:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_6467070",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "新浪财经_金融信息服务商",
-      "heroMetric": "股票回购增持再贷款优化措施满月 银行端对接提...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-04",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "新浪财经_金融信息服务商",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-04",
-          "val": "当日最新"
-        }
-      ],
-      "title": "股票回购增持再贷款优化措施满月 银行端对接提速 上市公司择时而动",
-      "instAvatar": "📡",
-      "instName": "新浪财经_金融信息服务商",
-      "sourceName": "新浪财经_金融信息服务商 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TcjdCTzNMbTlISUhJRXBSQ2xQS3F0anFlYmcyZ1dZekhyZ0F3eVRpcGRDNER1dmlYZkpXTktEWXVOeGtib0l1bHZ5NVRmV0VvX3UteFJLM2FMLVBhRkpITThhRGtiemJGcFZqaDhlaWE4bFRVVngzag?oc=5",
-      "filingDate": "2026-12-04",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】股票回购增持再贷款优化措施满月 银行端对接提速 上市公司择时而动",
-        "【信息来源与时间】首发媒体：新浪财经_金融信息服务商 | 原始时间戳：Fri, 04 Dec 2026 20:48:45 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_3923068",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Moomoo",
-      "heroMetric": "市场传闻：摩根大通正洽商将巴克莱银行的巴黎办...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-04",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Moomoo",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-04",
-          "val": "当日最新"
-        }
-      ],
-      "title": "市场传闻：摩根大通正洽商将巴克莱银行的巴黎办公室出售给这家总部位于伦敦的银行",
-      "instAvatar": "📡",
-      "instName": "Moomoo",
-      "sourceName": "Moomoo (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGxDaXZlbkdSTHpBMlBrWnBuODB5d29ERTVpUkJqbjdMTGd1dWszenBtZU1RZFd6d0ZzMUhMUlFSNDVJMkdwUWlDT3Fpd2ZYU1MzMy13OVl5d2lMMy1KRXkwTkVDX19Vd0EwVkVkS1A1ZmFDOWdITzZvWTcyNmRmaG42WkZRWXVJR2Q5dG9CZktjdl9sT2liX1kyTW5TMEZ3NXAtM3hjalZjM1RiUEJPcw?oc=5",
-      "filingDate": "2026-12-04",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】市场传闻：摩根大通正洽商将巴克莱银行的巴黎办公室出售给这家总部位于伦敦的银行",
-        "【信息来源与时间】首发媒体：Moomoo | 原始时间戳：Fri, 04 Dec 2026 21:55:53 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_571154",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "24/7 Wall St.",
-      "heroMetric": "Billionaire Ray Dalio’...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-03",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "24/7 Wall St.",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-03",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
-      "instAvatar": "📡",
-      "instName": "24/7 Wall St.",
-      "sourceName": "24/7 Wall St. (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUXREX2tqb0pzUmZERmVVTDc5STA2VHIzaHFQTmNhZDM3ZHpIMF84T2FFVXlnUTVmRkc3WWlvcWRaV2ItRjlVdWlBMF9SblZFcFJtSmxtMkRGUENyZTRIUUl1dlFIakh6blZEQTRCc3RCQ1U4TTBfUEhmTENKa0stc1ZZbGFGTGQ3THN4V1c4bkRkS2J3RHZiWVMwMWpTVXNJM0s4eUZ0Zld0cG41ZUs5dWFLdi1xZjFkMEFEdHc3SFVNSkF0?oc=5",
-      "filingDate": "2026-12-03",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
-        "【信息来源与时间】首发媒体：24/7 Wall St. | 原始时间戳：Thu, 03 Dec 2026 19:33:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_1732967",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Jiemian.com",
-      "heroMetric": "银行股增持新画像：城农商行高管组团增持，“百...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-03",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Jiemian.com",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-03",
-          "val": "当日最新"
-        }
-      ],
-      "title": "银行股增持新画像：城农商行高管组团增持，“百万股级”董事长浮现",
-      "instAvatar": "📡",
-      "instName": "Jiemian.com",
-      "sourceName": "Jiemian.com (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SRWxMNHgwb0ZzcVFIVjNNMGtfdGlDS01POTFGbWhZREpqNHJMN2EzbldpZzVHNW5XbElUTHJVNElZSThLUkNFZHlIWGo5NTFRdEE0bU4tZ1Y?oc=5",
-      "filingDate": "2026-12-03",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】银行股增持新画像：城农商行高管组团增持，“百万股级”董事长浮现",
-        "【信息来源与时间】首发媒体：Jiemian.com | 原始时间戳：Thu, 03 Dec 2026 13:19:20 GMT",
         "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
       ]
     }
