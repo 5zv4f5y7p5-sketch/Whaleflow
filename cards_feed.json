@@ -1,7 +1,335 @@
 {
-  "updated_at": "2026-12-27 17:14 UTC",
+  "updated_at": "2026-12-28 02:36 UTC",
   "total_cards": 300,
   "cards": [
+    {
+      "id": "news_8463804",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "东方财富",
+      "heroMetric": "主动ETF减持海澜之家、齐鲁银行、渝农商行",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-28",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "东方财富",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-28",
+          "val": "当日最新"
+        }
+      ],
+      "title": "主动ETF减持海澜之家、齐鲁银行、渝农商行",
+      "instAvatar": "📡",
+      "instName": "东方财富",
+      "sourceName": "东方财富 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwb2QwamQxdkFaUjRpS1NaRFYwQW1vVlZqNkJYeWd4WmhSUnBMcy16MzNuN2dWVkdlV0xkRlpRc09jUGNNN3J6c0VYVFNkODVDZmxkbS1obGlETEFkckJsdlQwNmZIZw?oc=5",
+      "filingDate": "2026-12-28",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】主动ETF减持海澜之家、齐鲁银行、渝农商行",
+        "【信息来源与时间】首发媒体：东方财富 | 原始时间戳：Mon, 28 Dec 2026 01:15:07 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_82325",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "AOL.com",
+      "heroMetric": "Billionaire Stanley Dr...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-26",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "AOL.com",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-26",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Billionaire Stanley Druckenmiller’s Fund Dumped Nearly 1.4 Million Shares and Walked Away From 2 Major U.S. Airlines",
+      "instAvatar": "📡",
+      "instName": "AOL.com",
+      "sourceName": "AOL.com (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTHlRMkVnZVA2UE1QVUxnd0IzNEtSSWNQTjVneTZEVUxieDM4X2FiYjczaU5xYk5JWEwtS1loLWZ3RTdkb2dOODVnRE5oLVNQZG9GR3lVd3U4OVZYdjd4SEtEWWdZOUFQdUtNdWZRRGtaZEs3d2xDZDhqR2R4dFI1UG95SnlUWnk2ekZlM2tBeFc3bms?oc=5",
+      "filingDate": "2026-12-26",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Billionaire Stanley Druckenmiller’s Fund Dumped Nearly 1.4 Million Shares and Walked Away From 2 Major U.S. Airlines",
+        "【信息来源与时间】首发媒体：AOL.com | 原始时间戳：Sat, 26 Dec 2026 19:34:12 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_8392687",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Yahoo Finance",
+      "heroMetric": "Billionaire George Sor...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-25",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Yahoo Finance",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-25",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+      "instAvatar": "📡",
+      "instName": "Yahoo Finance",
+      "sourceName": "Yahoo Finance (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFlTakZjNWZxV1BnWURpZHVja3JUMGJNUjlKMnRVN09lZi1TUzFteWMybGFRV0dZVWdBLW9aZjFLUVVXTnJVeWlhLWZReDUwdXllVHhWZWQ3TndtUldESU9PZVJJSXNfZm9YM3FKWDduYjJ6NFRNaXZYeldZQlZWQkR0Zmo0dk1FelFBQ3JfcHhiUlE5SWlQQUEySUU5cUVWdnc2Nm9PYw?oc=5",
+      "filingDate": "2026-12-25",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Fri, 25 Dec 2026 21:48:35 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_9941873",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "24/7 Wall St.",
+      "heroMetric": "Billionaire George Sor...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-25",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "24/7 Wall St.",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-25",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Billionaire George Soros' Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+      "instAvatar": "📡",
+      "instName": "24/7 Wall St.",
+      "sourceName": "24/7 Wall St. (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaEpyYU1fOHc4cFhIZFpYNmFUMTM1bEdBOGFIQkJja1RMYmVJWEc1TXF4RVkxR1FHWTBXaDZ1ZEp0RWxWekY1OUxrTzFVcUgxT1h3anBvOXo1TXlsRWM3NFByWTA3QUVTY00tMnRvOGZudGt4RXhzOG44TnFpbVhCUUVmc2djS1BSVFJxaUFFQXNrTVlybk1YbWt1QjAzMk44TVVtMXBYcWxlcHRNTGkzazhMQTRaa3E1N3plMFJNNUhuYjFMVktvbEM4UGZnV2hWbEtVQWdzODVqZVkxei1EX3gyNk5Dc19QVjhJSVl4blU?oc=5",
+      "filingDate": "2026-12-25",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Billionaire George Soros' Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+        "【信息来源与时间】首发媒体：24/7 Wall St. | 原始时间戳：Fri, 25 Dec 2026 21:48:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_6828441",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "同花顺财经",
+      "heroMetric": "同一笔银行股，两家险资为何一个买一个卖",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-24",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "同花顺财经",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-24",
+          "val": "当日最新"
+        }
+      ],
+      "title": "同一笔银行股，两家险资为何一个买一个卖",
+      "instAvatar": "📡",
+      "instName": "同花顺财经",
+      "sourceName": "同花顺财经 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84STBuX2tJdDdYUHl0ZHBHWWpqSTVMOUlSUG1QclhuSDh2dkJ0alREdU9JVkpMd3FJczZxZVYzNEtYRTRPMTJtaFBON2k5N1ktbks3X3k5aVpGb21NZ0dnVXJB?oc=5",
+      "filingDate": "2026-12-24",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】同一笔银行股，两家险资为何一个买一个卖",
+        "【信息来源与时间】首发媒体：同花顺财经 | 原始时间戳：Thu, 24 Dec 2026 21:43:33 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_3308311",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "中国基金报",
+      "heroMetric": "又出手了！平安人寿增持招商银行H股至22%",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-23",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "中国基金报",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-23",
+          "val": "当日最新"
+        }
+      ],
+      "title": "又出手了！平安人寿增持招商银行H股至22%",
+      "instAvatar": "📡",
+      "instName": "中国基金报",
+      "sourceName": "中国基金报 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fZjA5NDRYN1Npd2JrcWZ3UnlVcDZTeHJVUDh5d0poV2xKekg5WGZmSkZmSDNoaVdPWXpLOWwycUFLZ2FnQ1h2NF95N1FUaHZxUlVfaWdSNi1TZVV5TjB1NF9KdG5TQmJsTFNrZkpWU2hNRTYzT0JOTFR3?oc=5",
+      "filingDate": "2026-12-23",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】又出手了！平安人寿增持招商银行H股至22%",
+        "【信息来源与时间】首发媒体：中国基金报 | 原始时间戳：Wed, 23 Dec 2026 00:49:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_4841963",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "证券之星",
+      "heroMetric": "Pzena增持海尔智家926.72万股，持仓...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-23",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "证券之星",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-23",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Pzena增持海尔智家926.72万股，持仓比例升至9.06%_公司新闻",
+      "instAvatar": "📡",
+      "instName": "证券之星",
+      "sourceName": "证券之星 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DMERkZzB4Yk0xRWdEdHRxYjVkaDN0Ny1JNDd4OXNWOEw3blhlY0lsWGtwQ0syUHZEa0hQY21FQ0tBRmRHVUlVU2M1bXZSNGhOSS04R3NKUzNiMm81YUgwa3J3?oc=5",
+      "filingDate": "2026-12-23",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Pzena增持海尔智家926.72万股，持仓比例升至9.06%_公司新闻",
+        "【信息来源与时间】首发媒体：证券之星 | 原始时间戳：Wed, 23 Dec 2026 07:25:24 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_3236083",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "The Profile | Poli",
+      "heroMetric": "Who Is Bill Ackman? Pe...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-02",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "The Profile | ",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-02",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Who Is Bill Ackman? Pershing Square Founder Sees a Year-End Bull Run",
+      "instAvatar": "📡",
+      "instName": "The Profile | Polina Pompliano",
+      "sourceName": "The Profile | Polina Pompliano (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxSW9Xc0Y0SVVLS2phOFQyTE1OTmFjM2VUR2VpWDdDel9zdHZxRjVvU0JhWlUyd2JxMU9fckhNaldPOWZaeTRMeE9LdXBCNTRtYTEtdEptZklJcW01RmNFXw?oc=5",
+      "filingDate": "2026-12-02",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Who Is Bill Ackman? Pershing Square Founder Sees a Year-End Bull Run",
+        "【信息来源与时间】首发媒体：The Profile | Polina Pompliano | 原始时间戳：Wed, 02 Dec 2026 08:00:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
     {
       "id": "news_4234043",
       "category": "sovereign",
@@ -11971,334 +12299,6 @@
       "detailLogic": [
         "【实时异动快讯】Weekly market commentary",
         "【信息来源与时间】首发媒体：BlackRock | 原始时间戳：Sun, 06 Dec 2026 08:00:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_4280151",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "24/7 Wall St.",
-      "heroMetric": "Billionaire Ray Dalio’...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-03",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "24/7 Wall St.",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-03",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
-      "instAvatar": "📡",
-      "instName": "24/7 Wall St.",
-      "sourceName": "24/7 Wall St. (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUXREX2tqb0pzUmZERmVVTDc5STA2VHIzaHFQTmNhZDM3ZHpIMF84T2FFVXlnUTVmRkc3WWlvcWRaV2ItRjlVdWlBMF9SblZFcFJtSmxtMkRGUENyZTRIUUl1dlFIakh6blZEQTRCc3RCQ1U4TTBfUEhmTENKa0stc1ZZbGFGTGQ3THN4V1c4bkRkS2J3RHZiWVMwMWpTVXNJM0s4eUZ0Zld0cG41ZUs5dWFLdi1xZjFkMEFEdHc3SFVNSkF0?oc=5",
-      "filingDate": "2026-12-03",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Billionaire Ray Dalio’s Bridgewater Grew Its SanDisk Stake From 317 Shares to 66,756",
-        "【信息来源与时间】首发媒体：24/7 Wall St. | 原始时间戳：Thu, 03 Dec 2026 08:00:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_3551536",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Seeking Alpha",
-      "heroMetric": "Tracking George Soros’...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-01",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Seeking Alpha",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-01",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Tracking George Soros’s 13F Portfolio – Q3 2026 Update",
-      "instAvatar": "📡",
-      "instName": "Seeking Alpha",
-      "sourceName": "Seeking Alpha (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV0ZPUlVqcjd4MnplNXZvdkRUVXZFdUFpYXdjQjhhQnRiMmdNRV9XbTZHQy1RQ0NMR0JqVnJ3cGhIYkhqdDlmaWZtR1VFTUNBUkFGOWNlUHZhd0JkM0NxWmFKNmY4cjdOUWxLRjZlWk9qZFh4WkZKY1pOSjFuWUxRQzBRaXZRT0tuYWc?oc=5",
-      "filingDate": "2026-12-01",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Tracking George Soros’s 13F Portfolio – Q3 2026 Update",
-        "【信息来源与时间】首发媒体：Seeking Alpha | 原始时间戳：Tue, 01 Dec 2026 00:36:54 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_2236259",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Yahoo Finance",
-      "heroMetric": "Billionaire Stanley Dr...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-29",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Yahoo Finance",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-29",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-      "instAvatar": "📡",
-      "instName": "Yahoo Finance",
-      "sourceName": "Yahoo Finance (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzZWTzRpT2hqY0V0dzRQaUxuMG9mTEs2dl84cFc5dzhpOHBfWUtGTkE2Wi1uaU55bFc1QUdhVUdnbjd1OTk2QjZoTXhFS29MaUlkdXI3bm91d2x3Wk56UVVVUFcyQ3hDNENaZTAxRGo3Ql9wbGREbUl3VHZqZnNaY0pIdmZsUTc2aXdsY2JYcVUxQ2c1a08xd0c3QWJleGlLYlpvNUlaUC1pWUJGVFRGaHZXdw?oc=5",
-      "filingDate": "2026-11-29",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Sun, 29 Nov 2026 08:00:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_2690415",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Nasdaq",
-      "heroMetric": "Berkshire Hathaway Has...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-12",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Nasdaq",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-12",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Berkshire Hathaway Has 13% of Its Portfolio in American Express. Is the Stock a Buy in December?",
-      "instAvatar": "📡",
-      "instName": "Nasdaq",
-      "sourceName": "Nasdaq (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVDI2cm9CU0JEWkZ4LTdWang0U1I5a1lWbV9YSXhjWlRVRVQtbHpIeHUtT2lFTUJELUJwTEFFcVVhbWg3c1ctY1otQTFKOFJTcjQxNzdmZWtqVHZpd1BXQ0VjS2JWMzFjalg1NVlzVVpacGdOcVNqWG01Z1RoYjlDcTlFNEswcGFIbkNEUldkREhIaVRwcUVWRWVidmlLQVlyNGYzTHZfUGw5SFk?oc=5",
-      "filingDate": "2026-12-12",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Berkshire Hathaway Has 13% of Its Portfolio in American Express. Is the Stock a Buy in December?",
-        "【信息来源与时间】首发媒体：Nasdaq | 原始时间戳：Sat, 12 Dec 2026 13:05:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_3840404",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "CNBC",
-      "heroMetric": "Buffett's death may le...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-12",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "CNBC",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-12",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-      "instAvatar": "📡",
-      "instName": "CNBC",
-      "sourceName": "CNBC (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSTF6TWtTbmxvOVZEYWdiYnAzOXFLcXBwM2NkTmRodjJGOG9mQ0RFb043d0psejBwM3JwR05oOEdjZjAtYW5NUGxYRG9qZ0ZybVBUSGRGN3RYcTlFN2JXS01TSFdiR1R0WHVVNHNSdmR3VEVXQkRSSFdLZXo5S0tNN2x5SXFTMzRaVUtCeC1BZUM1LVhYdHFITzhKcjZqcUVjb1HSAacBQVVfeXFMTWFMMWw5REcwZ2pibU4wNy1fd1VkTXowN0Ntb0QyZXhocXRFcEprSDRJbUdFNFRJcHU1TG0weDJ5RUQ4eTc0WERLeUE2SjBzLVZMWlRqR201V3hRYTRZZUo0UF9uQld3M2xCY1NhMmVjMFZrMEZJdWl2UndySEJZLWdMWTk2dXd1STZXbTFMbXpaRm5TRnRIeFF4NWE2aVpuaXFhUkFVUHM?oc=5",
-      "filingDate": "2026-12-12",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-        "【信息来源与时间】首发媒体：CNBC | 原始时间戳：Sat, 12 Dec 2026 14:06:45 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_8440734",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "证券时报",
-      "heroMetric": "“跨境人民币结算迎新机遇！” 摩根大通银行（...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-10",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "证券时报",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-10",
-          "val": "当日最新"
-        }
-      ],
-      "title": "“跨境人民币结算迎新机遇！” 摩根大通银行（中国）副行长顾玮发声",
-      "instAvatar": "📡",
-      "instName": "证券时报",
-      "sourceName": "证券时报 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41cmczbVV0UUlXeW1sQngxNnhfZHA2OUQ1eDY2X0I5dk16U0k5NFotYmdreV9XS2R2QmdVSDhCTEJEd0VIRTl4Z19lY1hJRzEyenFfWlg1QzlFYm1N?oc=5",
-      "filingDate": "2026-12-10",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】“跨境人民币结算迎新机遇！” 摩根大通银行（中国）副行长顾玮发声",
-        "【信息来源与时间】首发媒体：证券时报 | 原始时间戳：Thu, 10 Dec 2026 12:35:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_2317231",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "21财经",
-      "heroMetric": "新希望系增持民生银行至5.55% 东方集团2...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-10",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "21财经",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-10",
-          "val": "当日最新"
-        }
-      ],
-      "title": "新希望系增持民生银行至5.55% 东方集团27年持股近乎清零",
-      "instAvatar": "📡",
-      "instName": "21财经",
-      "sourceName": "21财经 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON3IxMUFObUh4VFVrVFExLVVFRVdOWURRMmdlUkxPQTc0eEhNNVJCTFdhcXA4TzlVV3hqNDZ2NEtla1R5T0ZZVmVsdmJyTXRhbWZRRFNCYk04d19ZaG42djFvdnE4Wk5QWThfMGZBM1BNSTByTHlKVnBjc2NTRUVRRE9EZUJaVlJoNm5WN3ZlTUlqNDFx?oc=5",
-      "filingDate": "2026-12-10",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】新希望系增持民生银行至5.55% 东方集团27年持股近乎清零",
-        "【信息来源与时间】首发媒体：21财经 | 原始时间戳：Thu, 10 Dec 2026 09:15:05 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_1392578",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Yahoo Finance",
-      "heroMetric": "Billionaire Stanley Dr...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-09",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Yahoo Finance",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-09",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Billionaire Stanley Druckenmiller is Selling These 10 AI Stocks",
-      "instAvatar": "📡",
-      "instName": "Yahoo Finance",
-      "sourceName": "Yahoo Finance (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXIyYzdFQXpZVy1pV2FIR083NFRnVzhPLV9nc1BVWURGLVRBQU1qek1pOGtmeUl4bDhoOXczSnFjNHRTTXRsRy1UT0NGMFRiQXZHWndJMVVfaW5kOWo0eHFPTk5NY0E5MUdvbWw5OUdCS0s5eXYyT1JtaUFZekh5UWsta04yZjh5VGZ1bWVVSWo5RnV1T3JUQVhVc1dBOWp6QzFXd3NiemhadUw1?oc=5",
-      "filingDate": "2026-12-09",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Billionaire Stanley Druckenmiller is Selling These 10 AI Stocks",
-        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Wed, 09 Dec 2026 19:16:04 GMT",
         "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
       ]
     }
