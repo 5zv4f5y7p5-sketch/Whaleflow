@@ -1,7 +1,499 @@
 {
-  "updated_at": "2026-12-30 18:12 UTC",
+  "updated_at": "2026-12-31 03:19 UTC",
   "total_cards": 300,
   "cards": [
+    {
+      "id": "news_1762333",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "同花顺财经",
+      "heroMetric": "京东方A、中国重汽、立讯精密，遭主动ETF大...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-31",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "同花顺财经",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-31",
+          "val": "当日最新"
+        }
+      ],
+      "title": "京东方A、中国重汽、立讯精密，遭主动ETF大举减持",
+      "instAvatar": "📡",
+      "instName": "同花顺财经",
+      "sourceName": "同花顺财经 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wdVNtUVczRlFNS1J2U2VoU1pTaFBITkdIZXFfTkVEcC1vWGZoUXdqRmtDNHljWW9CMTBnRmdkaVdGSHBPbFBxaWJjWEItaUpZT0lacnlBSHloWlZCbHFoYUVB?oc=5",
+      "filingDate": "2026-12-31",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】京东方A、中国重汽、立讯精密，遭主动ETF大举减持",
+        "【信息来源与时间】首发媒体：同花顺财经 | 原始时间戳：Thu, 31 Dec 2026 02:05:45 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_7132725",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "24/7 Wall St.",
+      "heroMetric": "Billionaire Bill Ackma...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "24/7 Wall St.",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Billionaire Bill Ackman's Firm Unloaded 6 Million Shares of This Investment Giant and Still Had Nearly $1.9 Billion Left",
+      "instAvatar": "📡",
+      "instName": "24/7 Wall St.",
+      "sourceName": "24/7 Wall St. (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR19BRGRhUi1nX0E0dGY4MUtUaWt0LU44U00xMFItSnJiRFY5QWVOS1lXOHA3UXVlVVRwUmlWQmpadVlYc3l0ZE4yekU0NmdKLVlMVnpTNFlqVVI1dHloaUM3clVlOGtpUWJsbEIxeGhsYzJhYVpBRjNsekU2YVdOdHN0WE5leU9ZQlE3VjZnYjNpcHdsd0lQc3FmN0MzVlBSTDZXU3NtU2YtcXptb0YyUEpLQWcxYVpqZ1ZEeGhvSG1yWE93TmpWUTFyaEtLSTBkdEJVd096Sy1FazNLVUxfYmYxb0xPckdWTGtqWlkyMFM5ai1m?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Billionaire Bill Ackman's Firm Unloaded 6 Million Shares of This Investment Giant and Still Had Nearly $1.9 Billion Left",
+        "【信息来源与时间】首发媒体：24/7 Wall St. | 原始时间戳：Wed, 30 Dec 2026 18:20:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_7453120",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Yahoo Finance",
+      "heroMetric": "Billionaire Bill Ackma...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Yahoo Finance",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Billionaire Bill Ackman’s Firm Unloaded 6 Million Shares of This Investment Giant and Still Had Nearly $1.9 Billion Left",
+      "instAvatar": "📡",
+      "instName": "Yahoo Finance",
+      "sourceName": "Yahoo Finance (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOUhmRnRLZDRwVW5LdlRQMlYyLS00eExtMUpZcGg1RkV4WU5ZZXRaTFFPNV9sNTlpV3I4THRnOGE5VFl2b1ZSSjNQeW1LcGdaNXFZb1VrV2ZXYjRMbzlsUmNhVjNTTmxBSVJWVmlCeU9JVklRei0wVjJiM3FSQWxqWGVNdmtKSXVENWNBdXpfR1U1RWoycmtZc1FJRE16R0xWbXNsUw?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Billionaire Bill Ackman’s Firm Unloaded 6 Million Shares of This Investment Giant and Still Had Nearly $1.9 Billion Left",
+        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Wed, 30 Dec 2026 18:20:02 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_6046632",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Yahoo Finance",
+      "heroMetric": "Bill Ackman Took a $95...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Yahoo Finance",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Bill Ackman Took a $954 Million New Stake in Alcon Last Quarter. It Has Rallied 20% Since Sept. 30",
+      "instAvatar": "📡",
+      "instName": "Yahoo Finance",
+      "sourceName": "Yahoo Finance (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVhNOWhSNzNTbzlob3JrdWNOWHNqWHRrNWpOY21xYklvbk5Nd3l1TFpvM2dsTU4yUWJfdmZ2cy1HeTJPNEtBdzZwa04wdFprWmpkOXVYWmlkaXVlWFBCc2JrSm5hamkxWnNmRjFYX3pfMmNIc1hoRE11c1dQVFA0QThoQlhsUGJoY2dzbExCRGo2R0FxWU9qUA?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Bill Ackman Took a $954 Million New Stake in Alcon Last Quarter. It Has Rallied 20% Since Sept. 30",
+        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Wed, 30 Dec 2026 12:52:07 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_2291339",
+      "category": "macro",
+      "tag": "🌍 全球宏观巨鲸快讯",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "TIKR.com",
+      "heroMetric": "Stanley Druckenmiller,...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "TIKR.com",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "全球宏观巨鲸快讯",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Stanley Druckenmiller, George Soros and 10 Other Big Funds Sold Linde Last Quarter, While 13 Bought. Who’s Right?",
+      "instAvatar": "📡",
+      "instName": "TIKR.com",
+      "sourceName": "TIKR.com (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNWlNT3pwdWlheWttMHphcGxKLTN3clkxTWtDOEY3SVhHaElSbG1uOERUbjBKTG5TaW1WZ2tlcTVHSndMeE0xeWI2WElpeDZIRlZzQmRuZGRRUE1FVVlLdVhiaGpWcXEyNEk1NXFPUUV2YlJTNzg1czJnVlZsOGtpNl9tMEpxWmlRUW1TZHctZzFKeUhOVFlqSDFldS10Q0dsVzQ2LWxCQkZYMVZZM3NLdHRScTRnTGNWejlxcjlELWcxZ1pUa2NlMmh2S3ZjSTA?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Stanley Druckenmiller, George Soros and 10 Other Big Funds Sold Linde Last Quarter, While 13 Bought. Who’s Right?",
+        "【信息来源与时间】首发媒体：TIKR.com | 原始时间戳：Wed, 30 Dec 2026 11:32:07 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_4525490",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Yahoo Finance",
+      "heroMetric": "46.3% of Berkshire Hat...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Yahoo Finance",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026",
+      "instAvatar": "📡",
+      "instName": "Yahoo Finance",
+      "sourceName": "Yahoo Finance (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONC1PRTNIZ3UxdnF5bWlHVkd0N2tFQXdPcEdiQjFvbU94U0ltam5mVGVqdUtyUTRMbVVkTUJiWUFiRHlocVJZeTJwd25BX0NVYzB6LTljeHNfbjdERXV2UXF3dWw4V2Z4OWZBLVFmelZCRFU5YWlKY2x6QlFmMnoxdWtHMGt0TUpscU9mVmk5VDVwbmpBendpMWg0Z3lnR1VP?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026",
+        "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Wed, 30 Dec 2026 13:35:01 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_8934250",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Seeking Alpha",
+      "heroMetric": "BlackRock Low Duration...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Seeking Alpha",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "BlackRock Low Duration Bond Portfolio Q3 2026 Commentary (BFMSX)",
+      "instAvatar": "📡",
+      "instName": "Seeking Alpha",
+      "sourceName": "Seeking Alpha (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcU1Rcm80eUNhSDhzUDYxWG5FMi0wSVZLTEhQZXVOWlh2Zk1ZV2NNb19WYnFJbFVORkptODVaUHVKaXFXMllDdGl3NEFYLVpsMm1TY1UzcERVMlZFdVU0VVkyRVYyREE5OWx0Yi1BS1FBemdNM090ZHZob1lkYmwwMFNlNTlvTklHdE1EZ05vU2tKd0ljUHQ0UGwwcHV2Zw?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】BlackRock Low Duration Bond Portfolio Q3 2026 Commentary (BFMSX)",
+        "【信息来源与时间】首发媒体：Seeking Alpha | 原始时间戳：Wed, 30 Dec 2026 08:35:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_2340874",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "Quantisnow",
+      "heroMetric": "Berkshire Holds Its Al...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "Quantisnow",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Berkshire Holds Its Alphabet Stake Through the Slide",
+      "instAvatar": "📡",
+      "instName": "Quantisnow",
+      "sourceName": "Quantisnow (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNV9HdldtZlotdWFibVJ6MVJJMjl0a1R2WWxtX3dvNTI1MnhMV3A3bXAwdm1JeVhWalhQOVBkSm1PeU94TFhVTXE1R1gxOHZhOTFDb21zbF9KX1VvRUdmMGhPMHJiMm9GVF9KNkNGS0NsODFYZkdJdzdwT1FsNmFpY2tld1JTdW5LZnlqNHpzRHowaWYxNFNMODRqX1lwNVRyV001Mlc3Mlo3eHBPWUlMNEFwbVA?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Berkshire Holds Its Alphabet Stake Through the Slide",
+        "【信息来源与时间】首发媒体：Quantisnow | 原始时间戳：Wed, 30 Dec 2026 13:55:13 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_47145",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "东方财富",
+      "heroMetric": "持股比例达到25%，平安人寿举牌农业银行H股",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "东方财富",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "持股比例达到25%，平安人寿举牌农业银行H股",
+      "instAvatar": "📡",
+      "instName": "东方财富",
+      "sourceName": "东方财富 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhUDBqQUlfTmktUUpPWkEyMmN5VmpJVGZxamFvMHUwYTF6TFh6X0Zta2lodFpHbnZRVVAtQlRPSThqWVZKUjdhdDBMVlRXUTVDSEZVLTRhbG9zUng1TTR2a1Z2RQ?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】持股比例达到25%，平安人寿举牌农业银行H股",
+        "【信息来源与时间】首发媒体：东方财富 | 原始时间戳：Wed, 30 Dec 2026 16:03:26 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_1532239",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "21财经",
+      "heroMetric": "交行、长沙银行、成都银行盘中齐创新高 还有多...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "21财经",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "交行、长沙银行、成都银行盘中齐创新高 还有多家冲刺1倍PB",
+      "instAvatar": "📡",
+      "instName": "21财经",
+      "sourceName": "21财经 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaHVSdDRyUFRFV1hQa3BsNWxrUC04RXJDOVZXUHBqalVLNzhBV3pDdS1qTGRIMzBXQnBBWmtaMmRla0ptdTZmbEI5SV9JVGtaRFhCNnBWcWRjV3FCVGE5MzlZNnpCRDg5NHRoT09jaU5nZHlFTVo1VWZpU3Y1NXpUdGx1WFZ2OThFS2N2Mg?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】交行、长沙银行、成都银行盘中齐创新高 还有多家冲刺1倍PB",
+        "【信息来源与时间】首发媒体：21财经 | 原始时间戳：Wed, 30 Dec 2026 08:29:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_556023",
+      "category": "hk_cn",
+      "tag": "🇨🇳 中资与港股外资席位",
+      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "搜狐网",
+      "heroMetric": "平安人寿举牌农业银行H股，持股比例达25%",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-30",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "搜狐网",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "中资与港股外资席位",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-30",
+          "val": "当日最新"
+        }
+      ],
+      "title": "平安人寿举牌农业银行H股，持股比例达25%",
+      "instAvatar": "📡",
+      "instName": "搜狐网",
+      "sourceName": "搜狐网 (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1c0bndjSkU0cnVMWVdYd09JdE5nVC1QVU1TQ0VacnItUUNRbHNTc3lvMGRCcVNxeEg0WHM0RC16UDhrRkw5SjI4cDI5VlY1anlnV0FVUEQ3WFEtVWZXc0lLU2g0M2lOcFdUSkJCZ21wdXVkQTYxRWdXOEhWcHhCdUJOdVZIeHZ2?oc=5",
+      "filingDate": "2026-12-30",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】平安人寿举牌农业银行H股，持股比例达25%",
+        "【信息来源与时间】首发媒体：搜狐网 | 原始时间戳：Wed, 30 Dec 2026 10:06:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
+    {
+      "id": "news_2564952",
+      "category": "sovereign",
+      "tag": "🏛️ 主权与长线基金异动",
+      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
+      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
+      "accentColor": "#38bdf8",
+      "heroTicker": "BlackRock",
+      "heroMetric": "Weekly market commenta...",
+      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-14",
+      "subData": [
+        {
+          "name": "信源媒体",
+          "action": "BlackRock",
+          "val": "实时快讯"
+        },
+        {
+          "name": "监控维度",
+          "action": "主权与长线基金异动",
+          "val": "7×24 滚动"
+        },
+        {
+          "name": "发布日期",
+          "action": "2026-12-14",
+          "val": "当日最新"
+        }
+      ],
+      "title": "Weekly market commentary",
+      "instAvatar": "📡",
+      "instName": "BlackRock",
+      "sourceName": "BlackRock (实时快讯)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+      "filingDate": "2026-12-14",
+      "reportPeriod": "7×24 实时流",
+      "conviction": "8.8 / 10",
+      "detailLogic": [
+        "【实时异动快讯】Weekly market commentary",
+        "【信息来源与时间】首发媒体：BlackRock | 原始时间戳：Mon, 14 Dec 2026 08:00:00 GMT",
+        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
+      ]
+    },
     {
       "id": "news_5791771",
       "category": "macro",
@@ -11807,498 +12299,6 @@
       "detailLogic": [
         "【实时异动快讯】David Tepper Buys Lam Research as Druckenmiller Exits—One Billionaire Sees a Chip Trap",
         "【信息来源与时间】首发媒体：Yahoo Finance | 原始时间戳：Tue, 15 Dec 2026 15:45:04 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_5050013",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "US News Money",
-      "heroMetric": "The Complete Berkshire...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-15",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "US News Money",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-15",
-          "val": "当日最新"
-        }
-      ],
-      "title": "The Complete Berkshire Hathaway Portfolio | Investing",
-      "instAvatar": "📡",
-      "instName": "US News Money",
-      "sourceName": "US News Money (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2ZibW1qWmRPQUlTbmd5WmJVZ1VSODZrYzQtN1VFSXdDeU4yeHlXUFdLbXpmNUVTZ3RlUTlKWkZzcXk5S3FCQkdIcFdWbVBUZ3B6Z2JuS2tZaFNRLWpzQXhvSlhySUVtSUdncEV1Q2t3b1E1Q2NpeFNfT0F1LXEzNGFGY2ZvVU45ZkFBd1N3?oc=5",
-      "filingDate": "2026-12-15",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】The Complete Berkshire Hathaway Portfolio | Investing",
-        "【信息来源与时间】首发媒体：US News Money | 原始时间戳：Tue, 15 Dec 2026 21:09:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_8457801",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "BlackRock",
-      "heroMetric": "Weekly market commenta...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-13",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "BlackRock",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-13",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Weekly market commentary",
-      "instAvatar": "📡",
-      "instName": "BlackRock",
-      "sourceName": "BlackRock (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
-      "filingDate": "2026-12-13",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Weekly market commentary",
-        "【信息来源与时间】首发媒体：BlackRock | 原始时间戳：Sun, 13 Dec 2026 08:00:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_1764992",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "The Motley Fool",
-      "heroMetric": "Billionaire Stanley Dr...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-11-29",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "The Motley Foo",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-11-29",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-      "instAvatar": "📡",
-      "instName": "The Motley Fool",
-      "sourceName": "The Motley Fool (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlhGdjBpVEpPMkQ3ZDVtaHNjaV96cktrY0g5QmE2X29UMkxUMUZxc1VzN3lrMmNWVzdTR0hCekhfVVh2RjhualRUZGs5eHFQMUFoYnJpREFidm9rMERQdlFDVVNaRlNkcldubWlhbTFFQWVsTEQ3SmNPSWI4d0lvU204RVBYRVBfSkhkbXhibFBDWm10V3lVYjhyellJclh3MWhYRklNc2Vldw?oc=5",
-      "filingDate": "2026-11-29",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-        "【信息来源与时间】首发媒体：The Motley Fool | 原始时间戳：Sun, 29 Nov 2026 08:00:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_1526449",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "TradingView",
-      "heroMetric": "Jio Financial, Blackro...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-17",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "TradingView",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-17",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Jio Financial, Blackrock Each Subscribe To 101 Million Shares In JV Jio Blackrock Investment Advisers",
-      "instAvatar": "📡",
-      "instName": "TradingView",
-      "sourceName": "TradingView (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUFVwdTVYR2R6Z3N1REJTcE8xckNEQ0VGWGtrYmJpbUY4Qk44bnVIUmhUMWwyZjlPaDhnQW1ySTJNRFJsV2RlY2NXd0trY0NFVVpibDZNdzZsUXV6b2Y1dnVEWGtSbG1YT2gxLVVrUU93SmlJQlZza281NlpFZ2c0V29SWGNIcW5mcTJCVnVHXzFzTEl4V010TEppVFF6S19FVjhYcFBvS3RNYjJuN1FNdFF0V181cGYyQjNNRVRKNEVqVVg3V0JmOU5vU3lpWmJSRkw3azVkU0tHbDlVSUhQOFVualM0bHM2cC1PZHVadjEzZkEya0FaVWE5VllKQnc?oc=5",
-      "filingDate": "2026-12-17",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Jio Financial, Blackrock Each Subscribe To 101 Million Shares In JV Jio Blackrock Investment Advisers",
-        "【信息来源与时间】首发媒体：TradingView | 原始时间戳：Thu, 17 Dec 2026 14:17:31 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_4511345",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Yahoo Finance UK",
-      "heroMetric": "BlackRock Smaller Comp...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-17",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Yahoo Finance ",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-17",
-          "val": "当日最新"
-        }
-      ],
-      "title": "BlackRock Smaller Companies Trust Plc - Portfolio Update",
-      "instAvatar": "📡",
-      "instName": "Yahoo Finance UK",
-      "sourceName": "Yahoo Finance UK (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajB6amVkRXFaUzJsaktuVFlFVzVOVTVUZXFUNVhoUENLZF95a3pHeGNrdGFfTmxmaXplZGhsUXRCZ2x0ekZrQ08waTB2bVJ2STQ5ZFg5WVphd3hjbGhyM0pmZGd4LVJBemRMajdSV1kzRlJmUU5nN0R5b0lmMUxQZ1RpVHJhZ3QtUXhKXzFxQQ?oc=5",
-      "filingDate": "2026-12-17",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】BlackRock Smaller Companies Trust Plc - Portfolio Update",
-        "【信息来源与时间】首发媒体：Yahoo Finance UK | 原始时间戳：Thu, 17 Dec 2026 15:42:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_497509",
-      "category": "sovereign",
-      "tag": "🏛️ 主权与长线基金异动",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "marketscreener.com",
-      "heroMetric": "Blackrock Investment M...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-17",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "marketscreener",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "主权与长线基金异动",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-17",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Blackrock Investment Management no longer a public short seller in Coffee Stain Group",
-      "instAvatar": "📡",
-      "instName": "marketscreener.com",
-      "sourceName": "marketscreener.com (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWW5hVXA3Z1dKT0lFRzFhU3l0bUI3aWhBc0ZYTDBNRmNjUU1ITWU1S0c2cm5sVW80N0tlRkd1UDVnTVJZTlp3emZ3ZUVYc2tqUmFrcnJUZXdwb1BMQ2N2eGxBSk5vMEpoa04tRVhCeEFqTEh0NUE4RGNOb0VrRHBUMTRnLXJSNGlpaFU2elpfd1IzU2xoQlIyd1dfSGVJbFVOOWotaWpfeWxVWUNtMWEtalhBMC1mNk1wb2lZWk1xTzdSTEdIRmVWOG1tY3NISXRxNGNvNA?oc=5",
-      "filingDate": "2026-12-17",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Blackrock Investment Management no longer a public short seller in Coffee Stain Group",
-        "【信息来源与时间】首发媒体：marketscreener.com | 原始时间戳：Thu, 17 Dec 2026 16:13:23 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_9684780",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "大河财立方",
-      "heroMetric": "陕国投获批增持长安银行至6.57％ 银行资本...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-17",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "大河财立方",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-17",
-          "val": "当日最新"
-        }
-      ],
-      "title": "陕国投获批增持长安银行至6.57％ 银行资本补充压力仍受关注",
-      "instAvatar": "📡",
-      "instName": "大河财立方",
-      "sourceName": "大河财立方 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PdjAwaFRhRExZMXhGWXgzRTVqZ2d4WVl2SThjb2k0TDhDclhQemxoTXFWdVJndHRmamgzTDhJbGxEYk0tVVJNYmdIZWdveUtuLU9ORExvQQ?oc=5",
-      "filingDate": "2026-12-17",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】陕国投获批增持长安银行至6.57％ 银行资本补充压力仍受关注",
-        "【信息来源与时间】首发媒体：大河财立方 | 原始时间戳：Thu, 17 Dec 2026 14:22:02 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_3971877",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "Sohu",
-      "heroMetric": "摩根大通为超高净值客户服务的银行家配备了一支...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-17",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "Sohu",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-17",
-          "val": "当日最新"
-        }
-      ],
-      "title": "摩根大通为超高净值客户服务的银行家配备了一支AI智能体大军",
-      "instAvatar": "📡",
-      "instName": "Sohu",
-      "sourceName": "Sohu (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTVZnTk9iTmlVUnVMUVdKNEVwYnJ1S0lyLVU3N202YUhwLTJweVQyLUNkXzQ4SVhOcE5UaHh2TU0zaFNRdTg1Ym9YeEhnOG96UElDd05Cczhpd1MtWU84YVpCQWhzdUFKRUVDQllvZHpXc3I1UE9uZHp4TFBqMktrWjBfZnFTamtmUGlXRA?oc=5",
-      "filingDate": "2026-12-17",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】摩根大通为超高净值客户服务的银行家配备了一支AI智能体大军",
-        "【信息来源与时间】首发媒体：Sohu | 原始时间戳：Thu, 17 Dec 2026 16:42:57 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_6928953",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "证券之星",
-      "heroMetric": "主动ETF最新持仓：中际旭创、徐工机械获大幅...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-17",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "证券之星",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-17",
-          "val": "当日最新"
-        }
-      ],
-      "title": "主动ETF最新持仓：中际旭创、徐工机械获大幅增持",
-      "instAvatar": "📡",
-      "instName": "证券之星",
-      "sourceName": "证券之星 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BTWpvd2cxcUxfa0hFWGJpbUxPM2NacDNxMFlMYWxxQU9FVHo2N1k3NWRvQjh2b3JJOUViU0JwTDYxbVVsaWJTTUhzNWNLemwxOWZlNjBiME93VGM4SVZrUQ?oc=5",
-      "filingDate": "2026-12-17",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】主动ETF最新持仓：中际旭创、徐工机械获大幅增持",
-        "【信息来源与时间】首发媒体：证券之星 | 原始时间戳：Thu, 17 Dec 2026 01:29:53 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_6678194",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "WCIV",
-      "heroMetric": "MUSC buys Citadel Mall...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-16",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "WCIV",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-16",
-          "val": "当日最新"
-        }
-      ],
-      "title": "MUSC buys Citadel Mall Dillard’s; store expected to close in February",
-      "instAvatar": "📡",
-      "instName": "WCIV",
-      "sourceName": "WCIV (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNnJlaVpEMGVCcG9nYUFfSEZya0dpX2JPOXlWbE0xbXdqeV9PM1FuQXNhRmJDYnYzTE5pZ09CNUlrNENWV0ZCSkZQVURiOS1PYmUtZjZzemVucnh2SEM4TElNUXR5cFlJb0QxT0wza0k1eDU4MGJCbVFxLWVGV3MyeDEta01Mcmh5S1JxU3d4Uld6d2F1X1lMNVBLVndVSmZQ?oc=5",
-      "filingDate": "2026-12-16",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】MUSC buys Citadel Mall Dillard’s; store expected to close in February",
-        "【信息来源与时间】首发媒体：WCIV | 原始时间戳：Wed, 16 Dec 2026 20:16:55 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_4553415",
-      "category": "macro",
-      "tag": "🌍 全球宏观巨鲸快讯",
-      "tagColor": "bg-cyan-500/20 text-cyan-300 border border-cyan-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "24/7 Wall St.",
-      "heroMetric": "Billionaire Bill Ackma...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-16",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "24/7 Wall St.",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "全球宏观巨鲸快讯",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-16",
-          "val": "当日最新"
-        }
-      ],
-      "title": "Billionaire Bill Ackman Says Some Of His Best Businesses Haven't Been This Cheap Since March 2020. Here Are His Biggest Bets",
-      "instAvatar": "📡",
-      "instName": "24/7 Wall St.",
-      "sourceName": "24/7 Wall St. (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdFZxUVlQUUlKTU1JRkVXQUIyU255WDlST0RtcWRIOFhmejVlckFOSjNicHA4Ty1ZUDJ0TXhJNVY0Q2VZOW9FaEIydC00dFBRNGRERTdZMV91UGxmQ0xDYktJazlEMGloR3UxcjQ5WG9ZN3dBQUotYlRoYWxDc3NJTHdkSk1sbl9YMFpWd0ZCQ2ZxZEpoaDVpU1ZsUmV3Nm9xS0JWcjJQQ2FaNnZCWkF6MktOc3hucHFpbmV6NFhUemFtNTN3QUwwV0pEMk96dTYtcjZuYTFMSzg2UEZjbi1ZZXpxOGoydEJaWjljMnE0RUR5eGZ2WjY3Qk9R?oc=5",
-      "filingDate": "2026-12-16",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】Billionaire Bill Ackman Says Some Of His Best Businesses Haven't Been This Cheap Since March 2020. Here Are His Biggest Bets",
-        "【信息来源与时间】首发媒体：24/7 Wall St. | 原始时间戳：Wed, 16 Dec 2026 11:48:00 GMT",
-        "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
-      ]
-    },
-    {
-      "id": "news_3852485",
-      "category": "hk_cn",
-      "tag": "🇨🇳 中资与港股外资席位",
-      "tagColor": "bg-amber-500/20 text-amber-300 border border-amber-500/40",
-      "bgGradient": "from-slate-900 via-[#111827] to-[#0f172a]",
-      "accentColor": "#38bdf8",
-      "heroTicker": "东方财富",
-      "heroMetric": "据悉 摩根大通、美国银行将为日本出资的纽约芯...",
-      "heroLabel": "全球机构实时动态监测 · 发布于 2026-12-16",
-      "subData": [
-        {
-          "name": "信源媒体",
-          "action": "东方财富",
-          "val": "实时快讯"
-        },
-        {
-          "name": "监控维度",
-          "action": "中资与港股外资席位",
-          "val": "7×24 滚动"
-        },
-        {
-          "name": "发布日期",
-          "action": "2026-12-16",
-          "val": "当日最新"
-        }
-      ],
-      "title": "据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
-      "instAvatar": "📡",
-      "instName": "东方财富",
-      "sourceName": "东方财富 (实时快讯)",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NTEx5aVBKZklvQ0l0ZVY1VG02czQ0ZHlvUFB0WGJHUXU3TnJ0MzFFN0J4NjhBd3V4M2lVN1RXa0Y0OVRuMVNyUFlSSHg1aU9zd19nR1pxSGZXRnJocTFmbzd1MA?oc=5",
-      "filingDate": "2026-12-16",
-      "reportPeriod": "7×24 实时流",
-      "conviction": "8.8 / 10",
-      "detailLogic": [
-        "【实时异动快讯】据悉 摩根大通、美国银行将为日本出资的纽约芯片工厂提供合计210亿美元融资",
-        "【信息来源与时间】首发媒体：东方财富 | 原始时间戳：Wed, 16 Dec 2026 17:02:35 GMT",
         "【核验提示】点击下方「查验官方原始底稿」可直接跳转该条机构异动报道的原始网页链接。"
       ]
     }
